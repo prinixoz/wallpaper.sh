@@ -1,6 +1,6 @@
 <div align="center">
 
-  # ● Year Dots
+  # ● WALLPAPER.SH
 
   **A minimal, dynamic Linux wallpaper that visualizes the passing year—one dot at a time.**
 
