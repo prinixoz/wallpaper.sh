@@ -19,8 +19,7 @@
 
   <br />
 
-  <!-- Replace with a screenshot of your actual generated wallpaper! -->
-  <img src="./screenshot.png" alt="Year Dots Wallpaper Preview" width="85%" style="border-radius: 12px;" />
+  <img src="./screenshot.png" alt="wallpaper.sh Preview" width="85%" style="border-radius: 12px;" />
 
 </div>
 
@@ -28,17 +27,17 @@
 
 ## ✨ Features
 
-* **Daily Progress Grid** — Automatically renders a crisp 1920×1080 grid representing every day of the year (leap-year aware).
-* **Gruvbox-Inspired Palette** — Highlights the current day in warm orange (`#fe8019`), past days in soft white, and upcoming days in muted charcoal.
-* **Smart Caching** — Generates the image once per day to save CPU and disk writes (override anytime with `--force`).
-* **Truly Linux-Agnostic** — Works across major desktop environments, Wayland compositors, and X11 window managers.
-* **ImageMagick v6 & v7 Ready** — Automatically detects `magick` or `convert` so it runs cleanly on both rolling-release and LTS distros.
+- **Daily Progress Grid** — Automatically renders a crisp 1920×1080 grid representing every day of the year (leap-year aware).
+- **Gruvbox-Inspired Palette** — Highlights the current day in warm orange (`#fe8019`), past days in soft white, and upcoming days in muted charcoal.
+- **Smart Caching** — Generates the image once per day to save CPU and disk writes (override anytime with `--force`).
+- **Truly Linux-Agnostic** — Works across major desktop environments, Wayland compositors, and X11 window managers.
+- **ImageMagick v6 & v7 Ready** — Automatically detects `magick` or `convert` so it runs cleanly on both rolling-release and LTS distros.
 
 ---
 
 ## 🖥️ Supported Environments
 
-Year Dots automatically detects your active session and picks the right wallpaper setter:
+`wallpaper.sh` automatically detects your active session and picks the right wallpaper setter:
 
 | Environment Type | Supported DEs / WMs & Tools |
 | :--- | :--- |
